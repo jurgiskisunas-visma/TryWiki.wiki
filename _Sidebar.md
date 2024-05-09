@@ -1,1 +1,1 @@
-[SomeModule](https://github.com/jurgiskisunas-visma/TryWiki/blob/main/SomeModule/readme.md)
+https://github.com/jurgiskisunas-visma/TryWiki/blob/main/SomeModule/readme.md?plain=1
